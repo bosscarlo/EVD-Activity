@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tank Battle - 2 Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="gameContainer">
+    <canvas id="gameCanvas"></canvas>
+    <div id="ui">
+      <h2>Instructions</h2>
+      <p><strong>Player 1 (Blue):</strong> Move: W A S D | Fire: Space | Special: K</p>
+      <p><strong>Player 2 (Red):</strong> Move: Arrow Keys | Fire: Left Click | Special: Right Click</p>
+      <hr>
+      <div><strong>Player 1 Score:</strong> <span id="score1">0</span></div>
+      <div><strong>Player 1 Special:</strong> <span id="special1Type">None</span> (<span id="special1Count">0</span>)</div>
+      <hr>
+      <div><strong>Player 2 Score:</strong> <span id="score2">0</span></div>
+      <div><strong>Player 2 Special:</strong> <span id="special2Type">None</span> (<span id="special2Count">0</span>)</div>
+      <hr>
+      <button id="restartBtn">Restart Game</button>
+      <hr>
+      <div style="font-size:13px;color:#ddd">Pickups: gold squares. Pick one to get a special for 10s. Laser shows as a red beam.</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
